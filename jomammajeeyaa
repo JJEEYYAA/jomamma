@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>JO MAMMA SPACE</title>
+    <style>
+      body {
+        background-color: #ff00ff; /* кислотно-розовый фон */
+        color: #000000;
+        font-family: "Courier New", Courier, monospace; /* шрифт как на печатной машинке */
+        text-align: center;
+        padding-top: 50px;
+      }
+      h1 {
+        font-size: 4rem;
+        margin: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>JO MAMMAAAAAAAAA!</h1>
+    <p>jo mamma is so silly</p>
+    <p><small>Сайт создан в 1999 (ну, почти)</small></p>
+  </body>
+</html>
